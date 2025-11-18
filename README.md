@@ -1,4 +1,4 @@
-# exercises
+# startupscripts
 HttpStatusでは表示できない情報を追加で送信します。  
 今のところ下記のオプションが追加されます。  
 ## 依存MOD  
